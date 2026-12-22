@@ -34,15 +34,15 @@ shows it.*
 
 ## Download
 
-**[v0.8.2](https://github.com/stoatworks-labs/zero-eq/releases/tag/v0.8.2)** — prebuilt for macOS, Windows and Linux. Pick your platform:
+**[v0.8.4](https://github.com/stoatworks-labs/zero-eq/releases/tag/v0.8.4)** — prebuilt for macOS, Windows and Linux. Pick your platform:
 
 <details>
 <summary><b>macOS</b> — Universal (Apple Silicon + Intel)</summary>
 
 | Build | Download | Size |
 | --- | --- | --- |
-| Universal (Apple Silicon + Intel) · .dmg disk image | [`zero-eq-0.8.2-macos-universal.dmg`](https://github.com/stoatworks-labs/zero-eq/releases/download/v0.8.2/zero-eq-0.8.2-macos-universal.dmg) | 11 MB |
-| Universal (Apple Silicon + Intel) · .pkg installer | [`zero-eq-0.8.2-macos-universal.pkg`](https://github.com/stoatworks-labs/zero-eq/releases/download/v0.8.2/zero-eq-0.8.2-macos-universal.pkg) | 11 MB |
+| Universal (Apple Silicon + Intel) · .dmg disk image | [`zero-eq-0.8.4-macos-universal.dmg`](https://github.com/stoatworks-labs/zero-eq/releases/download/v0.8.4/zero-eq-0.8.4-macos-universal.dmg) | 11 MB |
+| Universal (Apple Silicon + Intel) · .pkg installer | [`zero-eq-0.8.4-macos-universal.pkg`](https://github.com/stoatworks-labs/zero-eq/releases/download/v0.8.4/zero-eq-0.8.4-macos-universal.pkg) | 11 MB |
 | Universal (Apple Silicon + Intel) · .zip archive | [`zero-eq-macos-universal.zip`](https://github.com/stoatworks-labs/zero-eq/releases/latest/download/zero-eq-macos-universal.zip) | 11 MB |
 
 </details>
@@ -52,10 +52,10 @@ shows it.*
 
 | Build | Download | Size |
 | --- | --- | --- |
-| x64 · .exe installer | [`zero-eq-0.8.2-windows-x86_64-setup.exe`](https://github.com/stoatworks-labs/zero-eq/releases/download/v0.8.2/zero-eq-0.8.2-windows-x86_64-setup.exe) | 3.0 MB |
-| ARM64 · .exe installer | [`zero-eq-0.8.2-windows-aarch64-setup.exe`](https://github.com/stoatworks-labs/zero-eq/releases/download/v0.8.2/zero-eq-0.8.2-windows-aarch64-setup.exe) | 2.7 MB |
-| x64 · .zip archive | [`zero-eq-windows-x86_64.zip`](https://github.com/stoatworks-labs/zero-eq/releases/latest/download/zero-eq-windows-x86_64.zip) | 5.6 MB |
-| ARM64 · .zip archive | [`zero-eq-windows-aarch64.zip`](https://github.com/stoatworks-labs/zero-eq/releases/latest/download/zero-eq-windows-aarch64.zip) | 5.5 MB |
+| x64 · .exe installer | [`zero-eq-0.8.4-windows-x86_64-setup.exe`](https://github.com/stoatworks-labs/zero-eq/releases/download/v0.8.4/zero-eq-0.8.4-windows-x86_64-setup.exe) | 2.9 MB |
+| ARM64 · .exe installer | [`zero-eq-0.8.4-windows-aarch64-setup.exe`](https://github.com/stoatworks-labs/zero-eq/releases/download/v0.8.4/zero-eq-0.8.4-windows-aarch64-setup.exe) | 2.6 MB |
+| x64 · .zip archive | [`zero-eq-windows-x86_64.zip`](https://github.com/stoatworks-labs/zero-eq/releases/latest/download/zero-eq-windows-x86_64.zip) | 5.5 MB |
+| ARM64 · .zip archive | [`zero-eq-windows-aarch64.zip`](https://github.com/stoatworks-labs/zero-eq/releases/latest/download/zero-eq-windows-aarch64.zip) | 5.3 MB |
 
 </details>
 
@@ -64,11 +64,11 @@ shows it.*
 
 | Build | Download | Size |
 | --- | --- | --- |
-| x64 · .deb package (Debian/Ubuntu) | [`zero-eq_0.8.2_amd64.deb`](https://github.com/stoatworks-labs/zero-eq/releases/download/v0.8.2/zero-eq_0.8.2_amd64.deb) | 2.3 MB |
-| ARM64 · .deb package (Debian/Ubuntu) | [`zero-eq_0.8.2_arm64.deb`](https://github.com/stoatworks-labs/zero-eq/releases/download/v0.8.2/zero-eq_0.8.2_arm64.deb) | 2.3 MB |
-| x64 · .rpm package (Fedora/RHEL) | [`zero-eq-0.8.2-1.x86_64.rpm`](https://github.com/stoatworks-labs/zero-eq/releases/download/v0.8.2/zero-eq-0.8.2-1.x86_64.rpm) | 2.3 MB |
-| ARM64 · .rpm package (Fedora/RHEL) | [`zero-eq-0.8.2-1.aarch64.rpm`](https://github.com/stoatworks-labs/zero-eq/releases/download/v0.8.2/zero-eq-0.8.2-1.aarch64.rpm) | 2.3 MB |
-| x64 · .zip archive | [`zero-eq-linux-x86_64.zip`](https://github.com/stoatworks-labs/zero-eq/releases/latest/download/zero-eq-linux-x86_64.zip) | 4.5 MB |
+| x64 · .deb package (Debian/Ubuntu) | [`zero-eq_0.8.4_amd64.deb`](https://github.com/stoatworks-labs/zero-eq/releases/download/v0.8.4/zero-eq_0.8.4_amd64.deb) | 2.8 MB |
+| ARM64 · .deb package (Debian/Ubuntu) | [`zero-eq_0.8.4_arm64.deb`](https://github.com/stoatworks-labs/zero-eq/releases/download/v0.8.4/zero-eq_0.8.4_arm64.deb) | 2.3 MB |
+| x64 · .rpm package (Fedora/RHEL) | [`zero-eq-0.8.4-1.x86_64.rpm`](https://github.com/stoatworks-labs/zero-eq/releases/download/v0.8.4/zero-eq-0.8.4-1.x86_64.rpm) | 2.8 MB |
+| ARM64 · .rpm package (Fedora/RHEL) | [`zero-eq-0.8.4-1.aarch64.rpm`](https://github.com/stoatworks-labs/zero-eq/releases/download/v0.8.4/zero-eq-0.8.4-1.aarch64.rpm) | 2.3 MB |
+| x64 · .zip archive | [`zero-eq-linux-x86_64.zip`](https://github.com/stoatworks-labs/zero-eq/releases/latest/download/zero-eq-linux-x86_64.zip) | 5.4 MB |
 | ARM64 · .zip archive | [`zero-eq-linux-aarch64.zip`](https://github.com/stoatworks-labs/zero-eq/releases/latest/download/zero-eq-linux-aarch64.zip) | 4.4 MB |
 
 </details>
