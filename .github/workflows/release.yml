@@ -50,7 +50,9 @@ jobs:
         run: cmake -B build -DCMAKE_BUILD_TYPE=Release ${{ matrix.cmake_arch }}
 
       - name: Build
-        run: cmake --build build --config Release --parallel
+        # A bare --parallel is unlimited jobs under Make. v0.8.3's linux-x86_64
+        # runner was shut down mid-compile twice, and its macOS build took 95 minutes.
+        run: cmake --build build --config Release --parallel 4
 
       - name: Derive version
         id: ver
