@@ -35,6 +35,10 @@ installs them for every user instead, to `/Library/Audio/Plug-Ins/VST3` and
 `C:\Program Files\Zero EQ\VST3\` instead, where no host looks: move it across by hand, or run a
 newer installer, which clears that copy away. Rescan plugins in your DAW.
 
+On macOS the standalone app asks for the microphone the first time it opens: that permission covers
+every audio input, an interface included. The plugin itself never asks. If you said no, the input is
+silent until you turn it on in System Settings → Privacy & Security → Microphone.
+
 ---
 
 ## The EQ

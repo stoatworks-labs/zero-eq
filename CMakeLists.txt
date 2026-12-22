@@ -51,6 +51,10 @@ juce_add_plugin(ZeroEQ
     COPY_PLUGIN_AFTER_BUILD TRUE
     VST3_CATEGORIES "Fx" "EQ"
     AU_MAIN_TYPE "kAudioUnitType_Effect"
+    # The standalone opens an audio input. Without the usage string macOS never lets it hear one,
+    # and the fleet's signer keys the audio-input entitlement off this same string.
+    MICROPHONE_PERMISSION_ENABLED TRUE
+    MICROPHONE_PERMISSION_TEXT "Zero EQ processes the audio input you choose, so you can hear the equaliser on it."
 )
 
 juce_generate_juce_header(ZeroEQ)
@@ -75,6 +79,20 @@ target_sources(ZeroEQ
         Source/GUI/PresetBar.cpp
         Source/GUI/ZeroEQLookAndFeel.cpp
 )
+
+# macOS, the standalone only: ask for the microphone when the app starts. Never in the
+# plug-ins, where the permission belongs to the host.
+if(APPLE AND TARGET ZeroEQ_Standalone)
+    target_sources(ZeroEQ_Standalone PRIVATE
+        Source/Permissions/StoatworksPermissions.m
+        Source/Permissions/StandaloneMicrophone.m)
+    set_source_files_properties(Source/Permissions/StoatworksPermissions.m
+        Source/Permissions/StandaloneMicrophone.m
+        PROPERTIES COMPILE_OPTIONS -fobjc-arc)
+    target_link_libraries(ZeroEQ_Standalone PRIVATE
+        "-framework AVFoundation" "-framework ApplicationServices"
+        "-framework CoreServices" "-framework Foundation")
+endif()
 
 target_compile_definitions(ZeroEQ
     PUBLIC
